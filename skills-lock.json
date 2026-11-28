@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "skills": {
+    "adk-agent-builder": {
+      "source": "google/adk-python",
+      "commit": "03725e8c67ca27b2c07569797a0c18e867e0b217",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/adk-agent-builder/SKILL.md",
+      "computedHash": "3dccd3a5d385161fbfeeece048f9579a01d167a6e55e5102ee325f9876123745",
+      "installMode": "copy"
+    },
+    "adk-debug": {
+      "source": "google/adk-python",
+      "commit": "03725e8c67ca27b2c07569797a0c18e867e0b217",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/adk-debug/SKILL.md",
+      "computedHash": "2231cb4c7cfe7b4dcaeac0d998b31716f5ea3ba286aeb10346169d0ba0234736",
+      "installMode": "copy"
+    },
+    "fastmcp-client-cli": {
+      "source": "PrefectHQ/fastmcp",
+      "commit": "a337640e424b98cb452ed58f5af408c3cdb4bbed",
+      "sourceType": "github",
+      "skillPath": "skills/fastmcp-client-cli/SKILL.md",
+      "computedHash": "bdde2217d4a510afe0f789e258b7b14ba970384194f295509409dfa7ba9196f8",
+      "installMode": "copy"
+    },
+    "fastmcp-server": {
+      "source": "PrefectHQ/fastmcp",
+      "commit": "a337640e424b98cb452ed58f5af408c3cdb4bbed",
+      "sourceType": "github",
+      "skillPath": "skills/fastmcp-server/SKILL.md",
+      "computedHash": "701b9aa01d0e0b8b54f0444a1bc3aacb606af339c1044d312e9acef80cbbfde6",
+      "installMode": "copy"
+    },
+    "mcp-builder": {
+      "source": "anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "sourceType": "github",
+      "skillPath": "skills/mcp-builder/SKILL.md",
+      "computedHash": "5a699fa929d99d7e6b1ebe10f13bf960d9ad452b70bd0733efd5d1de9524e285",
+      "installMode": "copy"
+    },
+    "uv": {
+      "source": "astral-sh/agent-plugins",
+      "commit": "855418fb9ebfada49a8345a5c3ada9db2cdc2419",
+      "sourceType": "github",
+      "skillPath": "plugins/astral/skills/uv/SKILL.md",
+      "computedHash": "dc731173401706ae12ce2e71d1b4b088149af9f0c5b7023301e11f0a16474380",
+      "installMode": "copy"
+    }
+  }
+}
